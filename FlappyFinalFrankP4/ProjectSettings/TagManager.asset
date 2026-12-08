@@ -41,3 +41,15 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Sky
+    uniqueID: 2559582389
+    locked: 0
+  - name: Bird
+    uniqueID: 3689763185
+    locked: 0
+  - name: Pillars
+    uniqueID: 181078177
+    locked: 0
+  - name: Ground
+    uniqueID: 20442151
+    locked: 0

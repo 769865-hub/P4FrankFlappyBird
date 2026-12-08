@@ -226,8 +226,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 20442151
+  m_SortingLayer: 4
   m_SortingOrder: 1
   m_Sprite: {fileID: 21300000, guid: 77deb065b169e6647b34c2b4e1334b57, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -579,10 +579,10 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -1735384907
+  m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 18caa41a0d2bdea479bfc9d68df37e4d, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 15a9feaa70447204ca1e20918585d72e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -602,8 +602,8 @@ Transform:
   m_GameObject: {fileID: 344958994}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.14026874, y: 18.178059, z: 0}
-  m_LocalScale: {x: 2.4932206, y: 4.364585, z: 1}
+  m_LocalPosition: {x: -38.362, y: 18.178059, z: 0}
+  m_LocalScale: {x: 0.624, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 72552904}
@@ -1124,8 +1124,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 20442151
+  m_SortingLayer: 4
   m_SortingOrder: 1
   m_Sprite: {fileID: 21300000, guid: 77deb065b169e6647b34c2b4e1334b57, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1224,8 +1224,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -605204111
+  m_SortingLayer: 2
   m_SortingOrder: 0
   m_Sprite: {fileID: -796057249, guid: 1649e8ab62143ab41bde0eacbb67ebfa, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1560,8 +1560,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -1735384907
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 18caa41a0d2bdea479bfc9d68df37e4d, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

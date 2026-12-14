@@ -26,7 +26,7 @@ public class RepeatingBackground : MonoBehaviour
 
     private void RepositionBackground()
     {
-        Vector2 groundOffset = new Vector2(groundHorizontalLength * 1.98f, 0);
+        Vector2 groundOffset = new Vector2(groundHorizontalLength * 1.933f, 0);
         transform.position = (Vector2)transform.position + groundOffset;
     }
 }
